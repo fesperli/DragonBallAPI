@@ -1,0 +1,6 @@
+@ExConsumoAPI_HostAddress = http://localhost:5079
+
+GET {{ExConsumoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
